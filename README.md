@@ -297,6 +297,7 @@ My solutions to leetcode problems
 | [1207-unique-number-of-occurrences](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1207-unique-number-of-occurrences) |
 | [1345-jump-game-iv](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1345-jump-game-iv) |
 | [1370-count-number-of-nice-subarrays](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1370-count-number-of-nice-subarrays) |
+| [1370-increasing-decreasing-string](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1370-increasing-decreasing-string) |
 | [1436-destination-city](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1436-destination-city) |
 | [1460-number-of-substrings-containing-all-three-characters](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1460-number-of-substrings-containing-all-three-characters) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1482-how-many-numbers-are-smaller-than-the-current-number) |
@@ -459,6 +460,7 @@ My solutions to leetcode problems
 | [1205-defanging-an-ip-address](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1205-defanging-an-ip-address) |
 | [1250-longest-common-subsequence](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1250-longest-common-subsequence) |
 | [1341-split-a-string-in-balanced-strings](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1341-split-a-string-in-balanced-strings) |
+| [1370-increasing-decreasing-string](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1370-increasing-decreasing-string) |
 | [1436-destination-city](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1436-destination-city) |
 | [1437-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1437-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1460-number-of-substrings-containing-all-three-characters](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1460-number-of-substrings-containing-all-three-characters) |
@@ -745,6 +747,7 @@ My solutions to leetcode problems
 | [1189-maximum-number-of-balloons](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1189-maximum-number-of-balloons) |
 | [1341-split-a-string-in-balanced-strings](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1341-split-a-string-in-balanced-strings) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1370-increasing-decreasing-string](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1370-increasing-decreasing-string) |
 | [1603-design-parking-system](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1603-design-parking-system) |
 | [1635-number-of-good-pairs](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1635-number-of-good-pairs) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1704-determine-if-string-halves-are-alike) |
