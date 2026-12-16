@@ -612,6 +612,7 @@ My solutions to leetcode problems
 | [1812-determine-color-of-a-chessboard-square](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1903-largest-odd-number-in-string](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1903-largest-odd-number-in-string) |
+| [1925-count-square-sum-triples](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1925-count-square-sum-triples) |
 | [1993-sum-of-all-subset-xor-totals](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1993-sum-of-all-subset-xor-totals) |
 | [2050-count-good-numbers](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/2050-count-good-numbers) |
 | [2119-a-number-after-a-double-reversal](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/2119-a-number-after-a-double-reversal) |
@@ -1357,6 +1358,7 @@ My solutions to leetcode problems
 |  |
 | ------- |
 | [1534-count-good-triplets](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1534-count-good-triplets) |
+| [1925-count-square-sum-triples](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1925-count-square-sum-triples) |
 | [1993-sum-of-all-subset-xor-totals](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/1993-sum-of-all-subset-xor-totals) |
 | [2170-count-number-of-maximum-bitwise-or-subsets](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/2170-count-number-of-maximum-bitwise-or-subsets) |
 | [2367-number-of-arithmetic-triplets](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/2367-number-of-arithmetic-triplets) |
