@@ -45,33 +45,30 @@ public:
         int n = accounts.size();
         DSU ds(n);
 
-        unordered_map<string, int> mp;
+        unordered_map<string, int> mailToNode;
 
         for (int i = 0; i < n; i++) {
-            int m = accounts[i].size();
+            for (int j = 1; j < accounts[i].size(); j++) {
+                if (mailToNode.count(accounts[i][j])) {
+                    ds.unionSize(mailToNode[accounts[i][j]], i);
+                }
 
-            for (int j = 1; j < m; j++) {
-                if (mp.count(accounts[i][j])) {
-                    ds.unionSize(i, mp[accounts[i][j]]);
-                }
-                else {
-                    mp[accounts[i][j]] = i;
-                }
+                mailToNode[accounts[i][j]] = i;
             }
         }
 
         unordered_map<int, vector<string>> merged;
 
-        for (auto &[email, idx] : mp) {
-            int root = ds.findPar(idx);
-            merged[root].push_back(email);
+        for (auto &[mail, idx] : mailToNode) {
+            merged[ds.findPar(idx)].push_back(mail);
         }
 
         vector<vector<string>> ans;
-        
-        for (auto &[idx, mails] : merged) {
+
+        for (auto &[root, mails] : merged) {
             sort(mails.begin(), mails.end());
-            mails.insert(mails.begin(), accounts[idx][0]);
+            mails.insert(mails.begin(), accounts[root][0]);
+
             ans.push_back(mails);
         }
 
