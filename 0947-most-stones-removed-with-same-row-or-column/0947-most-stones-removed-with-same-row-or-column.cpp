@@ -38,27 +38,27 @@ class DSU {
 
 class Solution {
 public:
-    const int N = 2e4+2;
 
     int removeStones(vector<vector<int>>& stones) {
-        DSU ds(N);
-        vector<bool> used(N);
-
-        for (auto &it : stones) {
-            int x = it[0], y = it[1];
-            used[x] = 1;
-            used[y+10001] = 1;
-            ds.unionSize(x, y+10001);
-        }
-
-        int comp = 0;
-
-        for (int i = 0; i < N; i++) {      
-            if(used[i] && ds.findPar(i) == i) {
-                comp++;
+        int n = stones.size();
+        DSU ds(n);
+        
+        for (int i = 0; i < n; i++) {
+            for (int j = i+1; j < n; j++) {
+                if (stones[i][0] == stones[j][0] || stones[i][1] == stones[j][1]) {
+                    ds.unionSize(i, j);
+                }
             }
         }
-
-        return stones.size() - comp;
+        
+        int leftStones = 0;
+        
+        for (int i = 0; i < n; i++) {
+            if (ds.findPar(i) == i) {
+                leftStones++;
+            }
+        }
+        
+        return n - leftStones;
     }
 };
