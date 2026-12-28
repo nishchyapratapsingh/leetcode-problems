@@ -245,6 +245,7 @@ My solutions to leetcode problems
 | [3838-weighted-word-mapping](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 | [3846-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/3846-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4008-restore-finishing-order](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/4008-restore-finishing-order) |
 | [4020-elevator-requests-i](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/4020-elevator-requests-i) |
 | [4058-compute-alternating-sum](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/4058-compute-alternating-sum) |
@@ -1064,6 +1065,7 @@ My solutions to leetcode problems
 | [2915-count-of-interesting-subarrays](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/2915-count-of-interesting-subarrays) |
 | [3364-minimum-positive-sum-subarray](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/3364-minimum-positive-sum-subarray) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/3427-sum-of-variable-length-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Bit Manipulation
 |  |
 | ------- |
