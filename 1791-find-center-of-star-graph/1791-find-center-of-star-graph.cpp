@@ -1,18 +1,10 @@
 class Solution {
 public:
     int findCenter(vector<vector<int>>& edges) {
-        unordered_set<int> s;
-
-        for (int nd : edges[0]) {
-            s.insert(nd);
+        if (edges[0][0] == edges[1][0] || edges[0][0] == edges[1][1]) {
+            return edges[0][0];
         }
-
-        for (int nd : edges[1]) {
-            if (s.count(nd)) {
-                return nd;
-            }
-        }
-
-        return -1;
+        
+        return edges[0][1];
     }
 };
