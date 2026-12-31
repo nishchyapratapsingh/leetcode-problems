@@ -1,33 +1,25 @@
 class Solution {
 public:
-    int findCheapestPrice(int n, vector<vector<int>>& flights, int src, int dst, int k) {
-        vector<vector<pair<int, int>>> adj(n);
+    const int inf = 1e8;
 
-        for (auto &e : flights) {
-            adj[e[0]].push_back({e[1], e[2]});
-        }
-        
-        vector<int> dist(n, INT_MAX);
+    int findCheapestPrice(int n, vector<vector<int>>& flights, int src, int dst, int k) {
+        vector<int> dist(n, inf);
         dist[src] = 0;
 
-        queue<tuple<int, int, int>> q;
-        q.emplace(0, src, 0); //stops, node, dist
+        for (int i = 0; i <= k; i++) {
+            vector<int> temp = dist;
 
-        while (!q.empty()) {
-            auto[st, nd, ds] = q.front();
-            q.pop();
+            for (auto &e : flights) {
+                int u = e[0], v = e[1], w = e[2];
 
-            if (st > k) continue;
-
-            for (auto &[neb, cost] : adj[nd]) {
-                
-                if (ds + cost < dist[neb]) {
-                    dist[neb] = ds + cost;
-                    q.emplace(st+1, neb, ds+cost);
+                if (dist[u] != inf && dist[u] + w < temp[v]) {
+                    temp[v] = dist[u] + w;
                 }
             }
+
+            dist = temp;
         }
 
-        return dist[dst] == INT_MAX ? -1 : dist[dst];
+        return dist[dst] == inf ? -1 : dist[dst];
     }
 };
