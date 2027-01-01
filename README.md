@@ -792,6 +792,7 @@ My solutions to leetcode problems
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0222-count-complete-tree-nodes](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/0367-valid-perfect-square) |
@@ -1397,6 +1398,7 @@ My solutions to leetcode problems
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/nishchyapratapsingh/leetcode-problems/tree/master/0374-guess-number-higher-or-lower) |
 ## Geometry
 |  |
